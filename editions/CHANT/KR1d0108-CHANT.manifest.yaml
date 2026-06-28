@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR1d0108/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR1d0108/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 周官禮異同評一卷
+  identifiers:
+    krp: KR1d0108
+  tags:
+    kr-categories: KR1d
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1d0108.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR1d0108_001-CHANT.yaml, hash: 'sha256:e4c3fc77382d1e8b656091cc9567fbe9272bf8c882f6185912ccdf237c7fbeea'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1d0108_001-CHANT.markers.yaml, hash: 'sha256:aa96ed8803700a9fa4e2ab1385c45c81320c202c687b086648249df048304edf'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1d0108_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 102
+  label: 周官禮異同評
+  type: section
+  level: 1
+hash: sha256:363b00ec7111d1d070c6de76c2fe590148931c163bd117dfdd2cfdd6c2c5dc65
