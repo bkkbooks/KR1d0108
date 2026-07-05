@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0108_001.yaml, hash: 'sha256:acad5ae7dffdb1944fd038147a4b0d9420b5380810fd4d387dd116d58f3bda37'}
+  - {seq: 1, filename: KR1d0108_001.yaml, hash: 'sha256:e4c3fc77382d1e8b656091cc9567fbe9272bf8c882f6185912ccdf237c7fbeea'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0108_001.markers.yaml, hash: 'sha256:6888970f91ba13694476f914209ac6a5570c947f7ec17e0682b4556d567e51b0'}
+  - {seq: 1, role: markers, filename: assets/KR1d0108_001.markers.yaml, hash: 'sha256:127afa71a3851a0c67815db4c256d77a60239786ca2d10d2634f69b50fa70664'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 周官禮異同評
   type: section
   level: 1
-hash: sha256:3bf0a0615f2ed4e10bf5e881a353bb77925d260cbb428fc27232250b61747a0b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9f9959c025656adeff65870a0f9589543935f07806ad9979e9ce755882aefa35

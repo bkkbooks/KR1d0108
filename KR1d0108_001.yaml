@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 周官禮異同評戴德刪古禮二百四篇為八十五篇謂之大戴禮戴聖刪大戴禮為四十九篇是為小戴禮後漢馬融盧植考諸家同異附戴聖篇章去其繁重及所敘略而行於世即今之禮是也鄭元亦依盧馬之本為注焉陸德明經典釋文敘録引陳邵周禮論序
-  hash: sha256:23c406d45a13357f955030ba08c1c2c16d2782f9b7dda9bddbb7db56a5834560
+  text: 周官禮異同評戴德刪古禮二百四篇為八十五篇謂之大戴禮戴聖刪大戴禮為四十九篇是為小戴禮後漢馬融盧植考諸家同異附戴聖篇章去其繁重及所敘略而行於世即今之禮是也鄭元亦依盧馬之本為注焉陸德明經典釋文敘錄引陳邵周禮論序
+  hash: sha256:d8b30b2c961e724972452cab65295251d3c75c1be8fad48e7933011bce79603c
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR1d0108_CHANT_001-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR1d0108.xml
-hash: sha256:acad5ae7dffdb1944fd038147a4b0d9420b5380810fd4d387dd116d58f3bda37
+hash: sha256:e4c3fc77382d1e8b656091cc9567fbe9272bf8c882f6185912ccdf237c7fbeea
