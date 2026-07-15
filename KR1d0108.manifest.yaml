@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1d0108/v1
 canonical_location: https://kanripo.org/bkk/KR1d0108/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 周官禮異同評一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0108_001.yaml, hash: 'sha256:e4c3fc77382d1e8b656091cc9567fbe9272bf8c882f6185912ccdf237c7fbeea'}
+  - {seq: 1, filename: KR1d0108_001.yaml, hash: 'sha256:acad5ae7dffdb1944fd038147a4b0d9420b5380810fd4d387dd116d58f3bda37'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0108_001.markers.yaml, hash: 'sha256:127afa71a3851a0c67815db4c256d77a60239786ca2d10d2634f69b50fa70664'}
+  - {seq: 1, role: markers, filename: assets/KR1d0108_001.markers.yaml, hash: 'sha256:3123e0e82f2df01e0ef76f4879d565b0508d8ee837affb12e9c9c7ff75287b6d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 周官禮異同評
   type: section
   level: 1
-hash: sha256:9f9959c025656adeff65870a0f9589543935f07806ad9979e9ce755882aefa35
+hash: sha256:161c0cf0c454beb34d49fd30d1f523b27ee4e184e5e096f32bda90d306c0f58c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
